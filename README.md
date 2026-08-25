@@ -4,11 +4,13 @@ Public binary releases of Guardian-K61FW for the Baofeng UV-K61 handheld radio.
 
 ## Compatibility warning
 
-Version 1.1 provides two separate firmware images. Use the `FD6818.bin` image only with **CHIPID `0x4819`** and the `FD6818B.bin` image only with **CHIPID `0x4829`**. The images are not interchangeable. Back up the original firmware and SPI flash before flashing.
+Version 1.2 provides two separate firmware images. Use the `FD6818.bin` image only with **CHIPID `0x4819`** and the `FD6818B.bin` image only with **CHIPID `0x4829`**. The images are not interchangeable. Version 1.2 detects a wrong image at startup and keeps the RF path locked, but you should still back up the original firmware and SPI flash before flashing.
 
-## Guardian 1.1 DATA SAFE
+## Guardian 1.2
 
-The firmware provides a persistent `VOICE` / `DATA SAFE` profile while retaining on-radio frequency, offset, power, band-lock and physical PTT control. FD6818 uses its vendor-documented direct baseband route; FD6818B uses its own experimental RX/TX audio-filter bypass.
+The firmware provides `VOICE` / `DATA SAFE` profiles while retaining on-radio frequency, offset, power, band-lock and physical PTT control. Version 1.2 adds a Guardian startup screen, 10 Hz direct frequency entry, 0.5/1.0 kHz steps, and non-blocking UART control for reading or atomically setting VFO A and B from Guardian/AIOC. UART commands cannot key PTT.
+
+FD6818 uses its vendor-documented direct baseband route; FD6818B uses its own experimental RX/TX audio-filter bypass.
 
 Both images are compile-verified for `thumbv6m-none-eabi`. The FD6818B driver, its data path and TX power mapping still require RF bench characterization; verify actual power, deviation and occupied bandwidth on a dummy load or permitted test channel before normal use.
 
