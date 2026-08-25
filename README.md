@@ -12,8 +12,8 @@ The firmware adds a persistent `VOICE` / `DATA SAFE` profile. DATA SAFE uses the
 
 The release is compile-verified for `thumbv6m-none-eabi`. The data path still requires RF bench characterization; verify deviation and occupied bandwidth on a dummy load or permitted test channel before normal use.
 
-Download the `.bin` file and verify it against the accompanying `.sha256` file on the [Releases page](https://github.com/bubakbubak500/Guardian-K61FW-Releases/releases).
+Download the `.bin` file and verify it against the accompanying `.sha256` file on the [Releases page](https://github.com/bubakbubak500/Guardian-K61FW-Releases/releases). Each binary release also includes the complete corresponding GPLv3 source archive built from the same tag.
 
-Source repository: [bubakbubak500/Guardian-K61FW](https://github.com/bubakbubak500/Guardian-K61FW) (private)
+Development repository: [bubakbubak500/Guardian-K61FW](https://github.com/bubakbubak500/Guardian-K61FW) (private). Public corresponding source is attached to each release.
 
 Guardian-K61FW is derived from the GPLv3 [Aura firmware](https://github.com/sophiel-meow/bf-k61-firmware-aura).
